@@ -18,7 +18,7 @@ Descriptions of functions:
 6. Timeout.ino >> timeout(int low, int high) | Uses a a timeout of random duration between _low_ and _high_ seconds to prevent continuous trials
 7. Tone.ino >> playtone(int frequency, int duration) | Plays a tone of _frequency_ pitch for _duration_ time || noise() | Plays a random set of tones (20ms each) for 1 second (50 random tones)
 8. Wash.ino >> dispenses through all 5 ports, to be implemented with EtOH and H2O
-9. customDelay.ino >> customDelay(int milliseconds) | does nothing over _milliseconds _of time and updates display after delay. 
+9. customDelay.ino >> customDelay(int milliseconds) | does nothing over _milliseconds _of time and updates display after delay. This allows gravity-fed alteration of dispensed volume
 
 # Bonsai - Start-up
 ## Download and initialize Bonsai
