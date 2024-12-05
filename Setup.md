@@ -1,0 +1,1 @@
+Setup information for hardware and software
