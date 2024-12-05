@@ -1,7 +1,8 @@
-# Download and initialize Bonsai
+# Bonsai - Start-up
+## Download and initialize Bonsai
 Download the Bonsai installer [here](https://bonsai-rx.org/docs/articles/installation.html), and if applicable the portable .ZIP folder
 
-# Setting up your environment: 
+## Setting up your environment: 
 You can use Bonsai.config from a previous user of Bonsai to record installed dependencies for a setup (stored in same location as executable) >> Finds and downloads all packages necessary to recover the expected state. 
 OR follow the following list of packages: 
 1. AForge
