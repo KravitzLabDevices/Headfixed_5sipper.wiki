@@ -1,4 +1,4 @@
-### Hardware setup
+#Hardware setup
 _The following page contains necessary information to build a wheel from scratch_
 
 ## 3D printing
@@ -11,9 +11,9 @@ Additional materials, with part numbers and descriptions, can be found [here](ht
 Some parts, such as head-fixing bars, depend on other setups. 
 
 ## Parts, by assembly
-# Wheel/rotary assembly
+### Wheel/rotary assembly
 
-# Liquid assembly
+### Liquid assembly
 
 # Camera setups
 
