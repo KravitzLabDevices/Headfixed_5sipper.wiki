@@ -10,4 +10,13 @@ _Recommendations:_ Use BambuLab printers with a PLA filament, using 'tree - auto
 Additional materials, with part numbers and descriptions, can be found [here](https://gowustl-my.sharepoint.com/:x:/g/personal/g_hugo_wustl_edu/EaOuVJT1JKpIhVpkQIZNZG8Bf5998FH6-mlXQf87iqTkyA?e=gtqCjN)\
 Some parts, such as head-fixing bars, depend on other setups. 
 
+## Parts, by assembly
+# Wheel/rotary assembly
+
+# Liquid assembly
+
+# Camera setups
+
+# Cage/railing assembly
+
 
