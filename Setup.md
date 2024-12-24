@@ -7,6 +7,23 @@ NOTE - If you download all arduino libraries FIRST, you will not need to add the
 
 All Arduino Libraries are held [here](https://github.com/KravitzLabDevices/Headfixed_5sipper/tree/main/Setup/Arduino_Libraries), or accessed via Headfixed_5sipper (main) >> Setup >> Arduino_Libraries
 > Download all Arduino libraries (as .ZIP files) and upload to Arduino IDE via Sketch (top-left corner) >> Include Library >> Add .ZIP Library
+
+In your environment, if using Arduino IDE to flash Adafruit chips, you can add this URL: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json to the Additional Boards Manager URLs option in the Arduino IDE's Preferences menu: 
+
+    **Download and install the latest version of the Arduino IDE**
+    **Open the IDE and navigate to Preferences**
+    **Add a URL to the Additional Boards Manager URLs option**
+    **Click OK to save the new preference settings **
+
+The Board Manager will automatically pick up new Adafruit boards and updates to existing boards each time it's opened. 
+
+You can also install Adafruit libraries using the Library Manager interface in the Arduino IDE: 
+
+    **Go to Sketch > Include Library > Manage Libraries**
+    **Search for the library you want to install**
+    **Select the latest version**
+    **Click Install**
+
 ## Arduino Functions 
 Load the functions from [Arduino Code](https://github.com/KravitzLabDevices/Headfixed_5sipper/tree/main/Arduino_code) into your Arduino IDE. 
 
