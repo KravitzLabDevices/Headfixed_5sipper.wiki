@@ -15,8 +15,8 @@ Some parts, such as head-fixing bars, depend on other setups.
 
 ### Liquid assembly
 
-# Camera setups
+### Camera setups
 
-# Cage/railing assembly
+### Cage/railing assembly
 
 
