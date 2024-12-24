@@ -10,8 +10,7 @@ All Arduino Libraries are held [here](https://github.com/KravitzLabDevices/Headf
 
 In your environment, if using Arduino IDE to flash Adafruit chips, you can add this URL: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json to the Additional Boards Manager URLs option in the Arduino IDE's Preferences menu: 
 
-    **Download and install the latest version of the Arduino IDE**
-    **Open the IDE and navigate to Preferences**
+    **Open the Arduino IDE and navigate to Preferences**
     **Add a URL to the Additional Boards Manager URLs option**
     **Click OK to save the new preference settings **
 
