@@ -19,4 +19,5 @@ Some parts, such as head-fixing bars, depend on other setups.
 
 ### Cage/railing assembly
 
+### Electronics
 
