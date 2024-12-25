@@ -11,7 +11,7 @@ Additional materials, with part numbers and descriptions, can be found [here](ht
 Some parts, such as head-fixing bars, depend on other setups. 
 
 ## Parts, by assembly
-> Parts are named and referenced in the link above or here: [part no. & descriptions](https://gowustl-my.sharepoint.com/:x:/g/personal/g_hugo_wustl_edu/EaOuVJT1JKpIhVpkQIZNZG8Bf5998FH6-mlXQf87iqTkyA?e=gtqCjN)
+> Parts are named (i.e, 'Rotary Encoder') and referenced (i.e, R4) in the link above or here: [part no. & descriptions](https://gowustl-my.sharepoint.com/:x:/g/personal/g_hugo_wustl_edu/EaOuVJT1JKpIhVpkQIZNZG8Bf5998FH6-mlXQf87iqTkyA?e=gtqCjN)
 ### Wheel/rotary assembly
 ![Wheel/Rotary Assembly](https://github.com/user-attachments/assets/ec5dac62-dbd9-4659-956d-b5892c718e0b)
 
