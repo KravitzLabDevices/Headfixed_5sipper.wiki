@@ -8,7 +8,7 @@ _Recommendations:_ Use BambuLab printers with a PLA filament, using 'tree - auto
 
 ## Additional materials
 Additional materials, with part numbers and descriptions, can be found [here](https://gowustl-my.sharepoint.com/:x:/g/personal/g_hugo_wustl_edu/EaOuVJT1JKpIhVpkQIZNZG8Bf5998FH6-mlXQf87iqTkyA?e=gtqCjN)\
-Some parts, such as head-fixing bars, depend on other setups. 
+Some parts, such as head-fixing bars, depend on photometry/head-fix setup.  
 
 ## Parts, by assembly
 > Parts are named (i.e, 'Rotary Encoder') and referenced (i.e, R4) in the link above or here: [part no. & descriptions](https://gowustl-my.sharepoint.com/:x:/g/personal/g_hugo_wustl_edu/EaOuVJT1JKpIhVpkQIZNZG8Bf5998FH6-mlXQf87iqTkyA?e=gtqCjN)
