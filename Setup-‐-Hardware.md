@@ -12,6 +12,7 @@ Some parts, such as head-fixing bars, depend on other setups.
 
 ## Parts, by assembly
 ### Wheel/rotary assembly
+![Wheel/Rotary Assembly](https://github.com/user-attachments/assets/ec5dac62-dbd9-4659-956d-b5892c718e0b)
 
 ### Liquid assembly
 
