@@ -1,4 +1,4 @@
-#Hardware setup
+# Hardware setup
 _The following page contains necessary information to build a wheel from scratch_
 
 ## 3D printing
