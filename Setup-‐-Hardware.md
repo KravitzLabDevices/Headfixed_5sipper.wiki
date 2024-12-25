@@ -16,6 +16,8 @@ Some parts, such as head-fixing bars, depend on other setups.
 ![Wheel/Rotary Assembly](https://github.com/user-attachments/assets/ec5dac62-dbd9-4659-956d-b5892c718e0b)
 > Use 6mm hex nuts and 6mm I.D. spacers between metal parts to minimize friction and to ensure balance of rotation. It is recommended to use a 6mm I.D./8mm O.D. cuff between the axle and the skateboard bearings to ensure balance. 
 ### Liquid assembly
+![Liquid Assembly](https://github.com/user-attachments/assets/a02b043d-7533-4b54-b52e-87a7bbdbad33)
+
 
 ### Camera setups
 
