@@ -19,6 +19,7 @@ Some parts, such as head-fixing bars, depend on photometry/head-fix setup.
 ![Liquid Assembly](https://github.com/user-attachments/assets/a02b043d-7533-4b54-b52e-87a7bbdbad33)
 > Solenoid is connected to Arduino via a 2-pin JST (L8) (ground + digital pin) through a solid-state relay (L7) to Arduino analog pin. Tubing (L3) connects syringe to solenoid valve and solenoid to spouts (L4). 
 ### Frame assembly
+![Frame Assembly](https://github.com/user-attachments/assets/cb38017f-8a60-40d7-9608-0e30b9d72d73)
 
 ### Camera setups
 
