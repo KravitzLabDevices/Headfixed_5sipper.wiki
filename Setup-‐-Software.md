@@ -12,6 +12,7 @@ In your environment, if using Arduino IDE to flash Adafruit chips, you can add t
 
     Open the Arduino IDE and navigate to Preferences
     Add a URL to the Additional Boards Manager URLs option
+    URL for Adafruit Boards: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
     Click OK to save the new preference settings
 
 The Board Manager will automatically pick up new Adafruit boards and updates to existing boards each time it's opened. 
