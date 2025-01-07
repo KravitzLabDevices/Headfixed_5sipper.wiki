@@ -10,8 +10,8 @@ All Arduino Libraries are held [here](https://github.com/KravitzLabDevices/Headf
 
 Add your Adafruit boards to your Arduino IDE: 
 
-    Go to tools >> Boards manager >> Search "Arduino SAMD Boards" 
-    Add this board package.
+    Go to tools >> Boards manager >> Search "Adafruit SAMD Boards" 
+    Add the Adafruit SAMD Boards by Adafruit in boards manager.
 
 In your environment, if using Arduino IDE to flash Adafruit chips, you can add this URL: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json to the Additional Boards Manager URLs option in the Arduino IDE's Preferences menu: 
 
