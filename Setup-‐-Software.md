@@ -9,6 +9,7 @@ All Arduino Libraries are held [here](https://github.com/KravitzLabDevices/Headf
 > Download all Arduino libraries (as .ZIP files) and upload to Arduino IDE via Sketch (top-left corner) >> Include Library >> Add .ZIP Library
 
 Add your Adafruit boards to your Arduino IDE: 
+
     Go to tools >> Boards manager >> Search "Arduino SAMD Boards" 
     Add this board package.
 
