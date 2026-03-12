@@ -17,6 +17,12 @@ Some parts, such as head-fixing bars, depend on photometry/head-fix setup.
 ## Parts, by assembly
 > Parts are named (i.e, 'Rotary Encoder') and referenced (i.e, R4) in the _additional materials_ link above or here: [part no. & descriptions](https://gowustl-my.sharepoint.com/:x:/g/personal/g_hugo_wustl_edu/EaOuVJT1JKpIhVpkQIZNZG8Bf5998FH6-mlXQf87iqTkyA?e=gtqCjN)
 ### Wheel/rotary assembly
+<img width="150" height="200" alt="download (73)" src="https://github.com/user-attachments/assets/5e267dd5-a183-4a3b-b691-595e6d79d3f4" />
+<img width="150" height="200" alt="download (69)" src="https://github.com/user-attachments/assets/1cb8a934-aff5-4e21-81f1-191de1f9dafe" />
+<img width="150" height="200" alt="download (70)" src="https://github.com/user-attachments/assets/e97cde70-554c-42f3-99a8-2c61e3ba425e" />
+<img width="200" height="150" alt="download (71)" src="https://github.com/user-attachments/assets/32de282d-100d-40c8-b539-ebba400d6cf8" />
+<img width="200" height="150" alt="download (72)" src="https://github.com/user-attachments/assets/05b0fba0-a69d-46cc-9671-b5229fd448d3" />
+
 ![Wheel/Rotary Assembly](https://github.com/user-attachments/assets/ec5dac62-dbd9-4659-956d-b5892c718e0b)
 > Use 6mm hex nuts and 6mm I.D. spacers between metal parts to minimize friction and to ensure balance of rotation. It is recommended to use a 6mm I.D./8mm O.D. cuff between the axle and the skateboard bearings to ensure balance. 
 ### Liquid assembly
