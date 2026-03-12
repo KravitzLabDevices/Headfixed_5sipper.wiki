@@ -2,7 +2,7 @@
 _The following page contains necessary information to build a wheel from scratch_   
 <img width="341" height="455" alt="download (66)" src="https://github.com/user-attachments/assets/ae2fa98c-b073-4fc7-95aa-c0f35599a975" />
 <img width="341" height="455" alt="download (67)" src="https://github.com/user-attachments/assets/401a249c-7162-43a9-af8e-335616777e90" />
-<img width="341" height="455" alt="download (68)" src="https://github.com/user-attachments/assets/0664c395-86f5-4baa-a506-2832920c7efd" />
+<img width="341" height="455" alt="download (68)" src="https://github.com/user-attachments/assets/0664c395-86f5-4baa-a506-2832920c7efd" />   
 
 
 ## 3D printing
